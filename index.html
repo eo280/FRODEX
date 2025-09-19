@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FRODEX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>FRODEX</h1>
+    <input type="text" placeholder="Search games...">
+  </header>
+
+  <main class="games-grid">
+    <div class="game-card">
+      <a href="https://www.bing.com/ck/a?!&&p=23f275b52b6788d3671f4bb53fd8fc214aae0d63bd2afc1e7bec4281fb4279cdJmltdHM9MTc1ODI0MDAwMA&ptn=3&ver=2&hsh=4&fclid=051d2c9e-0713-6cc3-3026-3a8c06696d8a&psq=1v1lol&u=a1aHR0cHM6Ly8xdjEubG9sLw"><!-- ضع رابط اللعبة هنا -->
+        <img src=PHOTOS\ODF (1).png>
+        <p>1V1.LOL</p>
+      </a>
+    </div>
+    <div class="game-card">
+      <a href="###">
+        <img src="###" alt="SNACK GAME">
+        <p>SNACK GAME</p>
+      </a>
+    </div>
+    <div class="game-card">
+      <a href="###">
+        <img src="###" alt="PUZZLE">
+        <p>PUZZLE</p>
+      </a>
+    </div>
+    <div class="game-card">
+      <a href="###">
+        <img src="###">
+        <p>CAR RACE</p>
+      </a>
+    </div>
+    <div class="game-card">
+      <a href="https://www.bing.com/ck/a?!&&p=3fcbd3406d1588b72c407ea4dc29323f6efaa28afba56acb677de1c7e31fafabJmltdHM9MTc1ODI0MDAwMA&ptn=3&ver=2&hsh=4&fclid=051d2c9e-0713-6cc3-3026-3a8c06696d8a&psq=mincraft+clud+front&u=a1aHR0cHM6Ly9kMXRtOTFyNHl0YnQ1NC5jbG91ZGZyb250Lm5ldC8yNzc5Y2JjYi1hMDJmLTQ4YTMtOWUyZS05NWE4ZDEyM2QxNjUvMTY4NTQ4MzQ2MTY2NS93ZWIvaW5kZXguaHRtbA">
+        <img src="https://www.bing.com/ck/a?!&&p=3fcbd3406d1588b72c407ea4dc29323f6efaa28afba56acb677de1c7e31fafabJmltdHM9MTc1ODI0MDAwMA&ptn=3&ver=2&hsh=4&fclid=051d2c9e-0713-6cc3-3026-3a8c06696d8a&psq=mincraft+clud+front&u=a1aHR0cHM6Ly9kMXRtOTFyNHl0YnQ1NC5jbG91ZGZyb250Lm5ldC8yNzc5Y2JjYi1hMDJmLTQ4YTMtOWUyZS05NWE4ZDEyM2QxNjUvMTY4NTQ4MzQ2MTY2NS93ZWIvaW5kZXguaHRtbA">
+        <p>MINECRAFT</p>
+      </a>
+    </div>
+    <div class="game-card">
+      <a href="###">
+        <img src="###" alt="COMING SOON">
+        <p>COMING SOON</p>
+      </a>
+    </div>
+    <div class="game-card">
+      <a href="###">
+        <img src="###" alt="COMING SOON">
+        <p>COMING SOON</p>
+      </a>
+    </div>
+    <div class="game-card">
+      <a href="###">
+        <img src="###" alt="COMING SOON">
+        <p>COMING SOON</p>
+      </a>
+    </div>
+  </main>
+
+<script>
+  // Get elements
+  const searchInput = document.querySelector("header input");
+  const gameCards = document.querySelectorAll(".game-card");
+
+  // Listen for typing in the search bar
+  searchInput.addEventListener("keyup", function() {
+    const filter = searchInput.value.toLowerCase();
+
+    gameCards.forEach(card => {
+      const gameName = card.querySelector("p").textContent.toLowerCase();
+      if (gameName.includes(filter)) {
+        card.style.display = "";
+      } else {
+        card.style.display = "none";
+      }
+    });
+  });
+</script>
+</body>
+</html>
